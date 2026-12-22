@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draws the Nokhatha identity from one geometry and writes every SVG.
 
-The mark reads three ways at once: the letter noon that opens نُوخذة,
+The mark reads three ways at once: the letter noon that opens نوخذة,
 the hull of a boom, and the Gulf crescent that lies on its back like a boat.
 Its dot is the pearl, or Suhail, the star the nokhatha steered by.
 Lettering is shaped with HarfBuzz and drawn as outlines, so no file needs a font.
@@ -140,7 +140,7 @@ def svg(w, h, body, label='Nokhatha', bg=None, rx=0):
 
 
 def lockup_ar(c):
-    d, w = shape('نُوخذة', AR_FONT, 700, 150)
+    d, w = shape('نوخذة', AR_FONT, 700, 150)
     mark_h = 168
     pad = 12
     gap = 30
@@ -151,7 +151,7 @@ def lockup_ar(c):
     # Arabic reads right to left: the mark comes first, on the right
     body = mark_fit(c, W - pad - mw, (H - mark_h) / 2 - 4, mw, mark_h)
     body += f'<path fill="{c["text"]}" transform="translate({pad} {base})" d="{d}"/>'
-    return svg(W, H, body, 'نُوخذة')
+    return svg(W, H, body, 'نوخذة')
 
 
 def lockup_en(c):
@@ -167,7 +167,7 @@ def lockup_en(c):
 
 
 def lockup_stacked(c):
-    ar, aw = shape('نُوخذة', AR_FONT, 700, 170)
+    ar, aw = shape('نوخذة', AR_FONT, 700, 170)
     en, ew = shape('NOKHATHA', LA_FONT, 600, 52, tracking=0.28)
     W = max(aw, ew, 360) + 80
     mark_h = 250
@@ -176,7 +176,7 @@ def lockup_stacked(c):
     body = mark_fit(c, (W - mw) / 2, 40, mw, mark_h)
     body += f'<path fill="{c["text"]}" transform="translate({(W - aw) / 2:.2f} {40 + mark_h + 30 + 150})" d="{ar}"/>'
     body += f'<path fill="{c["sub"]}" transform="translate({(W - ew) / 2:.2f} {H - 44})" d="{en}"/>'
-    return svg(W, H, body, 'نُوخذة Nokhatha')
+    return svg(W, H, body, 'نوخذة Nokhatha')
 
 
 def app_icon(size=1024, inset=0.155, maskable=False):
@@ -190,6 +190,13 @@ def app_icon(size=1024, inset=0.155, maskable=False):
     body = defs + f'<rect width="{size}" height="{size}" fill="url(#sea)"/>'
     body += mark_fit(DARK, m, m + drop, size - 2 * m, size - 2 * m, pearl_fill='url(#pearl)')
     return svg(size, size, body)
+
+
+def tile(size=256):
+    """The mark on a flat night square, for places that may be light or dark."""
+    m = size * 0.155
+    body = f'<rect width="{size}" height="{size}" rx="56" fill="#1C2340"/>'
+    return svg(size, size, body + mark_fit(DARK, m, m + size * 0.018, size - 2 * m, size - 2 * m))
 
 
 def mark_file(c, label='Nokhatha'):
@@ -217,6 +224,7 @@ def main():
         'lockup-en-dark.svg': lockup_en(DARK),
         'lockup-stacked.svg': lockup_stacked(LIGHT),
         'lockup-stacked-dark.svg': lockup_stacked(DARK),
+        'tile.svg': tile(),
         'app-icon.svg': app_icon(),
         'app-icon-maskable.svg': app_icon(maskable=True),
     }

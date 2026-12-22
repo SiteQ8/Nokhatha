@@ -9,7 +9,7 @@
       "en": "Suhail",
       "note_ar": "طلع سهيل فبرد الليل وبدا الحر ينكسر شوي شوي.",
       "note_en": "Suhail has risen, the nights cool and the heat slowly breaks.",
-      "hint_ar": "نظّف المزاريب وبدّل المساحات قبل أول مطرة.",
+      "hint_ar": "نظف المزاريب وبدل المساحات قبل أول مطرة.",
       "hint_en": "Clear the drains and replace the wipers before the first rain."
     },
     {
@@ -20,7 +20,7 @@
       "en": "Al-Wasm",
       "note_ar": "أول المطر وأحلى الجو.",
       "note_en": "The first rains and the best weather of the year.",
-      "hint_ar": "افحص المكيفات بعد القيظ، ونظّف السخان قبل البرد.",
+      "hint_ar": "افحص المكيفات بعد القيظ، ونظف السخان قبل البرد.",
       "hint_en": "Check the ACs after summer, and flush the water heater before the cold."
     },
     {
@@ -82,7 +82,7 @@
       "id": "kinna",
       "start": "04-29",
       "group": "qaith",
-      "ar": "الكنّة",
+      "ar": "الكنة",
       "en": "Al-Kinna",
       "note_ar": "يبدأ الحر وتختفي الثريا.",
       "note_en": "The heat begins and the Pleiades hide.",
@@ -97,7 +97,7 @@
       "en": "Al-Thurayya",
       "note_ar": "أول البوارح وأول الغبار.",
       "note_en": "The first Bawarih winds and the first dust.",
-      "hint_ar": "بدت البوارح، فنظّف فلاتر المكيفات كل أسبوعين.",
+      "hint_ar": "بدت البوارح، فنظف فلاتر المكيفات كل أسبوعين.",
       "hint_en": "The Bawarih have begun, so clean the AC filters every two weeks."
     },
     {
@@ -152,7 +152,7 @@
       "en": "Al-Kulaibain",
       "note_ar": "حر ورطوبة عالية قبل طلعة سهيل.",
       "note_en": "Heat and heavy humidity before Suhail rises.",
-      "hint_ar": "الرطوبة عالية، فشيّك تصريف المكيفات والتسريبات.",
+      "hint_ar": "الرطوبة عالية، فشيك تصريف المكيفات والتسريبات.",
       "hint_en": "Humidity is high, so check the AC drains and look for leaks."
     }
   ],

@@ -2235,7 +2235,7 @@ async function boot() {
   try {
     await loadData();
   } catch {
-    document.getElementById('app').innerHTML = '<p class="boot-error">تعذّر التحميل، جرّب مرة ثانية.<br>Could not load, please try again.</p>';
+    document.getElementById('app').innerHTML = '<p class="boot-error">تعذر التحميل، جرب مرة ثانية.<br>Could not load, please try again.</p>';
     return;
   }
   TODAY = nowISO();

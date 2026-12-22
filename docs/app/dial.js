@@ -5,8 +5,8 @@
 import { seasonRing, parseISO, diffDays, toISO } from '../engine/nokhatha.js';
 
 const GEO = {
-  compact: { w: 400, h: 400, cx: 200, cy: 200, rOut: 184, rIn: 154, tooth: 9, teeth: 9, dotR: 136, dotStep: 14, dot: 6, bead: 12, labels: false, title: 44, sub: 16, gapT: 30 },
-  labeled: { w: 640, h: 480, cx: 320, cy: 240, rOut: 168, rIn: 140, tooth: 8, teeth: 9, dotR: 122, dotStep: 13, dot: 5.5, bead: 11, labels: true, labelR: 200, title: 40, sub: 15, gapT: 28 },
+  compact: { w: 400, h: 400, cx: 200, cy: 200, rOut: 184, rIn: 154, tooth: 9, teeth: 9, dotR: 136, dotStep: 14, dot: 6, bead: 12, labels: false, title: 46, room: 210, gapT: 30 },
+  labeled: { w: 640, h: 480, cx: 320, cy: 240, rOut: 168, rIn: 140, tooth: 8, teeth: 9, dotR: 122, dotStep: 13, dot: 5.5, bead: 11, labels: true, labelR: 200, title: 42, room: 190, gapT: 28 },
 };
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -149,6 +149,9 @@ export function dialSVG(opts) {
   const [bx, by] = pt(g, (g.rIn + g.rOut) / 2, -90);
   const dir = lang === 'ar' ? 'rtl' : 'ltr';
   const cy = g.cy;
+  // a long season name in English is set smaller, so it stays inside the dots
+  const name0 = String(center.title || '');
+  const size = lang === 'ar' ? g.title : Math.min(g.title, Math.round(g.room / (name0.length * 0.54 || 1)));
   return `<svg class="dial dial-${mode}" viewBox="0 0 ${g.w} ${g.h}" role="img" aria-label="${esc(center.aria || center.title || '')}">
 <defs><radialGradient id="${id}-pearl" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#EEF1F4"/><stop offset="1" stop-color="#BFC7D5"/></radialGradient></defs>
 <g class="segs">${segs}</g>
@@ -157,7 +160,7 @@ export function dialSVG(opts) {
 <g class="dots">${dotSvg}</g>
 <circle class="bead" cx="${f(bx)}" cy="${f(by)}" r="${g.bead}" fill="url(#${id}-pearl)"/>
 ${labels}
-<text class="dial-title" x="${g.cx}" y="${cy + 2}" text-anchor="middle" direction="${dir}">${esc(center.title || '')}</text>
+<text class="dial-title" x="${g.cx}" y="${cy + 2}" font-size="${size}" text-anchor="middle" direction="${dir}">${esc(name0)}</text>
 <text class="dial-sub" x="${g.cx}" y="${cy + g.gapT + 2}" text-anchor="middle" direction="${dir}">${esc(center.line1 || '')}</text>
 <text class="dial-sub dial-sub2" x="${g.cx}" y="${cy + g.gapT * 2 - 2}" text-anchor="middle" direction="${dir}">${esc(center.line2 || '')}</text>
 </svg>`;

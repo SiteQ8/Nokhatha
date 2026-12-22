@@ -189,8 +189,6 @@ a { color: inherit; }
 /* Reem Kufi sets Latin words tightly, give English display text room to breathe */
 :root[lang="en"] { --display-ws: .18em; }
 :root[lang="en"] :is(.brand, .h1, .sec h2, .greet > span:first-child, .ask-q, .odo-v, .big, .year-nav strong, .about-name, .w-name, .w-tag, .sh-title, .dial-title, .display) { word-spacing: var(--display-ws); }
-.dial-compact .dial-title { font-size: 46px; }
-.dial-labeled .dial-title { font-size: 42px; }
 .dial .dial-sub { font-size: 15.5px; fill: var(--ink-2); }
 .dial .dial-sub2 { fill: var(--ink); font-weight: 600; }
 .dial .lbl { font-size: 15px; fill: var(--ink-2); font-weight: 500; }

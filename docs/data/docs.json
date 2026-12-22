@@ -79,7 +79,7 @@
           "UAE residence visa"
         ]
       },
-      "hint_ar": "جدّدها قبل انتهائها بشهرين على الأقل، وفي الكويت ما تتجدد إلا بضمان صحي ساري يغطي مدتها.",
+      "hint_ar": "جددها قبل انتهائها بشهرين على الأقل، وفي الكويت ما تتجدد إلا بضمان صحي ساري يغطي مدتها.",
       "hint_en": "Renew it at least two months before it ends; in Kuwait it renews only against valid health cover for its whole term.",
       "portal": {
         "KW": "https://www.moi.gov.kw",
@@ -164,14 +164,14 @@
         {
           "id": "fines",
           "icon": "alert",
-          "ar": "سدّد المخالفات المرورية إذا عندك",
+          "ar": "سدد المخالفات المرورية إذا عندك",
           "en": "Pay any traffic fines",
           "link": "https://www.moi.gov.kw"
         },
         {
           "id": "insurance",
           "icon": "shield",
-          "ar": "جدّد التأمين من منصة بيّمة",
+          "ar": "جدد التأمين من منصة بيمة",
           "en": "Renew the insurance on Beema",
           "link": "https://beema.iru.gov.kw"
         },
@@ -211,7 +211,7 @@
         {
           "id": "fines",
           "icon": "alert",
-          "ar": "سدّد كل المخالفات المرورية",
+          "ar": "سدد كل المخالفات المرورية",
           "en": "Pay every traffic fine",
           "link": "https://www.absher.sa"
         },
@@ -225,13 +225,13 @@
         {
           "id": "insurance",
           "icon": "shield",
-          "ar": "جدّد التأمين",
+          "ar": "جدد التأمين",
           "en": "Renew the insurance"
         },
         {
           "id": "pay",
           "icon": "wallet",
-          "ar": "جدّد الاستمارة في أبشر",
+          "ar": "جدد الاستمارة في أبشر",
           "en": "Renew the registration in Absher",
           "link": "https://www.absher.sa"
         }
@@ -249,7 +249,7 @@
         {
           "id": "fines",
           "icon": "alert",
-          "ar": "سدّد المخالفات المرورية",
+          "ar": "سدد المخالفات المرورية",
           "en": "Pay the traffic fines",
           "link": "https://u.ae"
         },
@@ -263,13 +263,13 @@
         {
           "id": "insurance",
           "icon": "shield",
-          "ar": "جدّد التأمين",
+          "ar": "جدد التأمين",
           "en": "Renew the insurance"
         },
         {
           "id": "pay",
           "icon": "wallet",
-          "ar": "جدّد الملكية في تطبيق الجهة المرورية",
+          "ar": "جدد الملكية في تطبيق الجهة المرورية",
           "en": "Renew the registration in your authority's app",
           "link": "https://u.ae"
         }
@@ -287,27 +287,27 @@
         {
           "id": "fines",
           "icon": "alert",
-          "ar": "سدّد المخالفات المرورية",
+          "ar": "سدد المخالفات المرورية",
           "en": "Pay the traffic fines",
           "link": "https://portal.moi.gov.qa"
         },
         {
           "id": "inspection",
           "icon": "gauge",
-          "ar": "الفحص الفني (فاحص) إذا طُلب",
+          "ar": "الفحص الفني (فاحص) إذا طلب",
           "en": "Technical inspection (Fahes) if required",
           "link": "https://portal.moi.gov.qa"
         },
         {
           "id": "insurance",
           "icon": "shield",
-          "ar": "جدّد التأمين",
+          "ar": "جدد التأمين",
           "en": "Renew the insurance"
         },
         {
           "id": "pay",
           "icon": "wallet",
-          "ar": "جدّد الاستمارة في مطراش",
+          "ar": "جدد الاستمارة في مطراش",
           "en": "Renew the registration in Metrash2",
           "link": "https://portal.moi.gov.qa"
         }
@@ -325,27 +325,27 @@
         {
           "id": "fines",
           "icon": "alert",
-          "ar": "سدّد المخالفات المرورية",
+          "ar": "سدد المخالفات المرورية",
           "en": "Pay the traffic fines",
           "link": "https://www.bahrain.bh"
         },
         {
           "id": "inspection",
           "icon": "gauge",
-          "ar": "الفحص الفني إذا طُلب",
+          "ar": "الفحص الفني إذا طلب",
           "en": "Technical inspection if required",
           "link": "https://www.bahrain.bh"
         },
         {
           "id": "insurance",
           "icon": "shield",
-          "ar": "جدّد التأمين",
+          "ar": "جدد التأمين",
           "en": "Renew the insurance"
         },
         {
           "id": "pay",
           "icon": "wallet",
-          "ar": "جدّد التسجيل في بوابة الحكومة",
+          "ar": "جدد التسجيل في بوابة الحكومة",
           "en": "Renew the registration on the government portal",
           "link": "https://www.bahrain.bh"
         }
@@ -363,27 +363,27 @@
         {
           "id": "fines",
           "icon": "alert",
-          "ar": "سدّد المخالفات المرورية",
+          "ar": "سدد المخالفات المرورية",
           "en": "Pay the traffic fines",
           "link": "https://www.rop.gov.om"
         },
         {
           "id": "inspection",
           "icon": "gauge",
-          "ar": "الفحص الفني إذا طُلب",
+          "ar": "الفحص الفني إذا طلب",
           "en": "Technical inspection if required",
           "link": "https://www.rop.gov.om"
         },
         {
           "id": "insurance",
           "icon": "shield",
-          "ar": "جدّد التأمين",
+          "ar": "جدد التأمين",
           "en": "Renew the insurance"
         },
         {
           "id": "pay",
           "icon": "wallet",
-          "ar": "جدّد الملكية في خدمات الشرطة",
+          "ar": "جدد الملكية في خدمات الشرطة",
           "en": "Renew the registration through the ROP services",
           "link": "https://www.rop.gov.om"
         }

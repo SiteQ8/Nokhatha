@@ -121,7 +121,7 @@ function renderSeasons() {
 <h3>${esc(se[lang])}${i === 0 ? `<span class="here">${esc(DYN[lang].here)}</span>` : ''}<span class="grp">${esc(SEA.groups[se.group][lang])}</span></h3>
 <p class="dates">${esc(E.formatDate(start, lang, y))} ${esc(DYN[lang].to)} ${esc(E.formatDate(end, lang, y))}</p>
 <p class="len"><span class="bar"><i data-pct="${pct}"></i></span><span class="n">${esc(days(s.length))}</span></p>
-<p class="do">${icon('spark')}<span>${esc(se['hint_' + lang])}</span></p>
+<p class="do">${esc(se['hint_' + lang])}</p>
 </li>`;
   }).join('');
   for (const bar of $$('#seasons .len i')) bar.style.width = `${bar.dataset.pct}%`;

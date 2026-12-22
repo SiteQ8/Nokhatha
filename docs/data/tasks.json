@@ -106,7 +106,7 @@
     },
     {
       "id": "plumber",
-      "ar": "سبّاك",
+      "ar": "سباك",
       "en": "Plumber"
     },
     {
@@ -158,9 +158,9 @@
         "bawarih": 14,
         "heat": 14
       },
-      "ar": "نظّف فلاتر المكيفات",
+      "ar": "نظف فلاتر المكيفات",
       "en": "Clean the AC filters",
-      "why_ar": "الغبار يسد الفلتر فيشتغل المكيف أكثر ويبرّد أقل، وفي الحر والبوارح يتعبى أسرع فنقرّب الموعد لكل أسبوعين.",
+      "why_ar": "الغبار يسد الفلتر فيشتغل المكيف أكثر ويبرد أقل، وفي الحر والبوارح يتعبى أسرع فنقرب الموعد لكل أسبوعين.",
       "why_en": "Dust clogs the filter so the unit works harder and cools less, and in the heat and the Bawarih it fills faster, so the reminder comes every two weeks."
     },
     {
@@ -176,7 +176,7 @@
       },
       "ar": "غسيل المكيفات وفحص الفريون",
       "en": "AC wash and refrigerant check",
-      "why_ar": "الغسيل قبل الحر يرجّع كفاءة المكيف ويكشف نقص الفريون قبل لا يخرب بعز القيظ.",
+      "why_ar": "الغسيل قبل الحر يرجع كفاءة المكيف ويكشف نقص الفريون قبل لا يخرب بعز القيظ.",
       "why_en": "A wash before the heat restores efficiency and catches low refrigerant before it fails in peak summer."
     },
     {
@@ -224,7 +224,7 @@
       },
       "ar": "تنظيف وتعقيم التانكي",
       "en": "Clean and disinfect the water tank",
-      "why_ar": "الحر يسرّع الترسبات والطحالب في التانكي، والماي اللي تشربه وتطبخ فيه يمر منه.",
+      "why_ar": "الحر يسرع الترسبات والطحالب في التانكي، والماي اللي تشربه وتطبخ فيه يمر منه.",
       "why_en": "Heat speeds up sediment and algae in the tank, and the water you drink and cook with passes through it."
     },
     {
@@ -240,7 +240,7 @@
       },
       "ar": "تبديل شموع فلتر الماي",
       "en": "Replace the water filter cartridges",
-      "why_ar": "الشمعة إذا شبعت صارت تجمع البكتيريا بدل ما تنقّي.",
+      "why_ar": "الشمعة إذا شبعت صارت تجمع البكتيريا بدل ما تنقي.",
       "why_en": "A saturated cartridge starts collecting bacteria instead of filtering."
     },
     {
@@ -272,7 +272,7 @@
       },
       "ar": "فحص السخان وتنظيفه من الترسبات",
       "en": "Service the water heater",
-      "why_ar": "الترسبات تاكل السخان من داخل وتطوّل التسخين، والأحسن تنظفه قبل ما يدخل البرد.",
+      "why_ar": "الترسبات تاكل السخان من داخل وتطول التسخين، والأحسن تنظفه قبل ما يدخل البرد.",
       "why_en": "Scale eats the heater from inside and slows heating, so flush it before the cold arrives."
     },
     {
@@ -287,7 +287,7 @@
       },
       "ar": "فحص تسريبات الماي",
       "en": "Check for water leaks",
-      "why_ar": "سكّر كل الحنفيات وراقب العداد، فإذا تحرك عندك تسريب مخفي.",
+      "why_ar": "سكر كل الحنفيات وراقب العداد، فإذا تحرك عندك تسريب مخفي.",
       "why_en": "Close every tap and watch the meter, and if it moves you have a hidden leak."
     },
     {
@@ -319,7 +319,7 @@
       },
       "ar": "فحص عوازل الدرايش والأبواب",
       "en": "Check the window and door seals",
-      "why_ar": "البوارح تدخّل الغبار من أصغر فتحة، والعازل الزين يوفر عليك تنظيف وكهرباء.",
+      "why_ar": "البوارح تدخل الغبار من أصغر فتحة، والعازل الزين يوفر عليك تنظيف وكهرباء.",
       "why_en": "The Bawarih push dust through the smallest gap, and good seals save cleaning and power."
     },
     {
@@ -361,7 +361,7 @@
       },
       "ar": "فحص خرطوم وصمام الغاز",
       "en": "Inspect the gas hose and regulator",
-      "why_ar": "الحر ينشّف الخرطوم ويشققه، ورغوة الصابون تكشف أي تسريب.",
+      "why_ar": "الحر ينشف الخرطوم ويشققه، ورغوة الصابون تكشف أي تسريب.",
       "why_en": "Heat dries and cracks the hose, and soapy water reveals any leak."
     },
     {
@@ -390,7 +390,7 @@
       },
       "ar": "رش الحشرات",
       "en": "Pest control",
-      "why_ar": "الرش المنتظم يمنع المشكلة قبل لا تكبر، خصوصاً مع دخول الحر.",
+      "why_ar": "الرش المنتظم يمنع المشكلة قبل لا تكبر، خصوصا مع دخول الحر.",
       "why_en": "Regular treatment stops problems before they grow, especially as the heat comes in."
     },
     {
@@ -405,7 +405,7 @@
       },
       "ar": "فحص الطبلون والأفياش",
       "en": "Check the breaker panel and sockets",
-      "why_ar": "أحمال الصيف تسخّن التوصيلات، والفحص السنوي يلقى الفيش اللي بدا يذوب.",
+      "why_ar": "أحمال الصيف تسخن التوصيلات، والفحص السنوي يلقى الفيش اللي بدا يذوب.",
       "why_en": "Summer loads heat the connections, and a yearly check finds the socket that has started to melt."
     },
     {
@@ -453,7 +453,7 @@
       },
       "ar": "تبديل فلتر مكيف السيارة",
       "en": "Replace the cabin AC filter",
-      "why_ar": "هذا الفلتر اللي تتنفس منه داخل السيارة، والغبار يشبّعه بسرعة.",
+      "why_ar": "هذا الفلتر اللي تتنفس منه داخل السيارة، والغبار يشبعه بسرعة.",
       "why_en": "This is the filter you breathe through inside the car, and dust saturates it quickly."
     },
     {
@@ -501,7 +501,7 @@
       },
       "ar": "فحص التواير وتاريخ صنعها",
       "en": "Inspect the tires and their age",
-      "why_ar": "الحر يرفع ضغط التاير ويكبّر خطر الانفجار، والتاير القديم يتشقق حتى لو ممشاه قليل.",
+      "why_ar": "الحر يرفع ضغط التاير ويكبر خطر الانفجار، والتاير القديم يتشقق حتى لو ممشاه قليل.",
       "why_en": "Heat raises tire pressure and the risk of a blowout, and old tires crack even with low mileage."
     },
     {
@@ -515,7 +515,7 @@
       },
       "ar": "ضغط التواير",
       "en": "Tire pressure",
-      "why_ar": "افحصه الصبح والتواير باردة، لأن الحرارة تغيّر القراءة.",
+      "why_ar": "افحصه الصبح والتواير باردة، لأن الحرارة تغير القراءة.",
       "why_en": "Check it in the morning while the tires are cold, since heat changes the reading."
     },
     {
@@ -563,7 +563,7 @@
       },
       "ar": "فحص البطارية",
       "en": "Test the battery",
-      "why_ar": "الحر يقصّر عمر البطارية، فافحصها قبل القيظ لا تخذلك بنص الطريق.",
+      "why_ar": "الحر يقصر عمر البطارية، فافحصها قبل القيظ لا تخذلك بنص الطريق.",
       "why_en": "Heat shortens battery life, so test it before peak summer leaves you stranded."
     },
     {
@@ -579,7 +579,7 @@
       },
       "ar": "تبديل المساحات",
       "en": "Replace the wipers",
-      "why_ar": "الشمس تنشّف مطاط المساحات، وما تنتبه لها إلا مع أول مطرة.",
+      "why_ar": "الشمس تنشف مطاط المساحات، وما تنتبه لها إلا مع أول مطرة.",
       "why_en": "The sun hardens the rubber, and you only notice when the first rain falls."
     },
     {
@@ -659,7 +659,7 @@
       },
       "ar": "تنظيف قاع الطراد",
       "en": "Clean the hull",
-      "why_ar": "الحشف والطحالب تبطّئ الطراد وتزيد صرف البانزين، وتنظيفه كل ثلاث شهور يرجّع سرعته.",
+      "why_ar": "الحشف والطحالب تبطئ الطراد وتزيد صرف البانزين، وتنظيفه كل ثلاث شهور يرجع سرعته.",
       "why_en": "Barnacles and weed slow the boat and burn more fuel, and cleaning every three months restores its speed."
     },
     {
@@ -710,7 +710,7 @@
       },
       "ar": "تغيير زيت الدراجة",
       "en": "Change the motorbike oil",
-      "why_ar": "مكينة الدراجة صغيرة وتسخن بسرعة في حرّنا، فزيتها يخرب أسرع من زيت السيارة.",
+      "why_ar": "مكينة الدراجة صغيرة وتسخن بسرعة في حرنا، فزيتها يخرب أسرع من زيت السيارة.",
       "why_en": "A motorbike engine is small and runs hot in our heat, so its oil wears out faster than a car's."
     },
     {
@@ -724,9 +724,9 @@
       "every": {
         "months": 1
       },
-      "ar": "تشحيم الجنزير وشدّه",
+      "ar": "تشحيم الجنزير وشده",
       "en": "Lube and adjust the chain",
-      "why_ar": "الغبار ياكل الجنزير والتروس، والتشحيم كل شهر يطوّل عمرهم ويخلي الغيار ناعم.",
+      "why_ar": "الغبار ياكل الجنزير والتروس، والتشحيم كل شهر يطول عمرهم ويخلي الغيار ناعم.",
       "why_en": "Dust eats the chain and sprockets, and a monthly lube makes them last and keeps shifting smooth."
     },
     {
@@ -777,7 +777,7 @@
       },
       "ar": "تشغيل المولد تجربة",
       "en": "Run the generator as a test",
-      "why_ar": "المولد اللي ما يشتغل فترة يخونك وقت انقطاع الكهرباء، فشغّله ربع ساعة كل شهر.",
+      "why_ar": "المولد اللي ما يشتغل فترة يخونك وقت انقطاع الكهرباء، فشغله ربع ساعة كل شهر.",
       "why_en": "A generator left idle lets you down in a power cut, so run it for fifteen minutes every month."
     },
     {
@@ -809,7 +809,7 @@
       },
       "ar": "فحص الكلور وحموضة الماي",
       "en": "Test chlorine and pH",
-      "why_ar": "الحر يطيّر الكلور بسرعة، والماي اللي ما ينفحص كل أسبوع يخضرّ ويضر الجلد والعيون.",
+      "why_ar": "الحر يطير الكلور بسرعة، والماي اللي ما ينفحص كل أسبوع يخضر ويضر الجلد والعيون.",
       "why_en": "Heat burns off chlorine fast, and water that is not tested weekly turns green and hurts skin and eyes."
     },
     {
@@ -843,7 +843,7 @@
       },
       "ar": "تجهيز المسبح للصيف",
       "en": "Get the pool ready for summer",
-      "why_ar": "قبل الكنّة افحص المضخة والإضاءة والبلاط، لأن الفنيين يزحمون في الصيف.",
+      "why_ar": "قبل الكنة افحص المضخة والإضاءة والبلاط، لأن الفنيين يزحمون في الصيف.",
       "why_en": "Before Al-Kinna check the pump, lights and tiles, because technicians get busy in summer."
     },
     {
@@ -860,7 +860,7 @@
       },
       "ar": "فحص الري والتنقيط",
       "en": "Check the irrigation drippers",
-      "why_ar": "النقاط المسدود يموّت الزرع في أيام، والبوارح تسد النقاطات بالغبار أسرع.",
+      "why_ar": "النقاط المسدود يموت الزرع في أيام، والبوارح تسد النقاطات بالغبار أسرع.",
       "why_en": "A blocked dripper kills a plant in days, and the Bawarih clog drippers with dust faster."
     },
     {
@@ -972,66 +972,66 @@
       "every": {
         "months": 1
       },
-      "ar": "سدّد فاتورة الكهرباء والماي",
+      "ar": "سدد فاتورة الكهرباء والماي",
       "en": "Pay the electricity and water bill",
-      "why_ar": "الفاتورة تقفز في الصيف لأن التكييف ياخذ أكثر من نصف الاستهلاك، فتابعها كل شهر قبل ما تتراكم، واضبط المكيف على 24 درجة ونظّف الفلاتر كل أسبوعين بالحر.",
+      "why_ar": "الفاتورة تقفز في الصيف لأن التكييف ياخذ أكثر من نصف الاستهلاك، فتابعها كل شهر قبل ما تتراكم، واضبط المكيف على 24 درجة ونظف الفلاتر كل أسبوعين بالحر.",
       "why_en": "The bill jumps in summer because cooling takes more than half of the power, so keep up with it monthly before it piles up, set the AC to 24 and clean the filters every two weeks in the heat."
     }
   ],
   "travel": [
     {
       "id": "valve",
-      "ar": "سكّر محبس الماي الرئيسي",
+      "ar": "سكر محبس الماي الرئيسي",
       "en": "Close the main water valve"
     },
     {
       "id": "heaters",
-      "ar": "طفّ السخانات",
+      "ar": "طف السخانات",
       "en": "Switch off the water heaters"
     },
     {
       "id": "fridge",
-      "ar": "فضّ الثلاجة من الأكل اللي يخرب",
+      "ar": "فض الثلاجة من الأكل اللي يخرب",
       "en": "Clear the fridge of food that will spoil"
     },
     {
       "id": "unplug",
-      "ar": "فصّل الأجهزة من الأفياش",
+      "ar": "فصل الأجهزة من الأفياش",
       "en": "Unplug the appliances"
     },
     {
       "id": "ac",
-      "ar": "قرّر عن المكيفات: وحدة على حرارة معتدلة تحمي الأثاث من حر الصيف",
+      "ar": "قرر عن المكيفات: وحدة على حرارة معتدلة تحمي الأثاث من حر الصيف",
       "en": "Decide on the ACs: one on a moderate setting protects the furniture from the summer heat"
     },
     {
       "id": "windows",
-      "ar": "سكّر الدرايش وسدّ الستاير",
+      "ar": "سكر الدرايش وسد الستاير",
       "en": "Lock the windows and draw the curtains"
     },
     {
       "id": "deliveries",
-      "ar": "وقّف الطلبات والتوصيل المتكرر",
+      "ar": "وقف الطلبات والتوصيل المتكرر",
       "en": "Pause deliveries and recurring orders"
     },
     {
       "id": "neighbour",
-      "ar": "بلّغ جار تثق فيه وعطه رقمك",
+      "ar": "بلغ جار تثق فيه وعطه رقمك",
       "en": "Tell a neighbour you trust and leave your number"
     },
     {
       "id": "car",
-      "ar": "ظلّل على السيارة، وافصل البطارية أو خل أحد يشغلها كل أسبوع",
+      "ar": "ظلل على السيارة، وافصل البطارية أو خل أحد يشغلها كل أسبوع",
       "en": "Shade the car, and disconnect the battery or have someone run it weekly"
     },
     {
       "id": "meters",
-      "ar": "صوّر عدادات الكهرباء والماي قبل لا تطلع",
+      "ar": "صور عدادات الكهرباء والماي قبل لا تطلع",
       "en": "Photograph the power and water meters before you leave"
     },
     {
       "id": "subs",
-      "ar": "وقّف الاشتراكات اللي ما راح تستخدمها بالسفر",
+      "ar": "وقف الاشتراكات اللي ما راح تستخدمها بالسفر",
       "en": "Pause subscriptions you won't use while away"
     }
   ],

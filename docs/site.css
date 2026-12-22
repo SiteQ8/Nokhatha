@@ -1,15 +1,18 @@
 /* Nokhatha site: an almanac. Shares tokens, the mark, buttons, bands and the dial with the app. */
 
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+:root { --sand: #E9E1D3; --here: #A4262C; --on-here: #FFF9F2; --column: calc(50% - 520px); --gutter: clamp(18px, 4vw, 40px); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --sand: #2A2F3E; } }
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .skip { position: absolute; inset-inline-start: 12px; top: -60px; z-index: 100; padding: 10px 16px; border-radius: 10px; background: var(--ink); color: var(--on-ink); text-decoration: none; font-weight: 600; }
 .skip:focus { top: 12px; }
 
-.hero, .section, .foot, .dateline { max-width: 1120px; margin-inline: auto; padding-inline: clamp(18px, 4vw, 40px); }
+.hero, .section, .foot, .dateline { max-width: 1120px; margin-inline: auto; padding-inline: var(--gutter); }
 
 /* navigation */
-.nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: calc(12px + env(safe-area-inset-top)) clamp(18px, 4vw, 40px) 12px; background: color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.nav { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: calc(12px + env(safe-area-inset-top)) max(var(--gutter), var(--column)) 12px; background: var(--bg); border-bottom: 1px solid var(--line); }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--font-display); font-weight: 600; font-size: 23px; color: var(--ink); }
 .brand .mark { width: 34px; height: 34px; }
 .nav-links { display: none; gap: 28px; }
@@ -24,7 +27,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 @media (max-width: 440px) { .nav-end .btn-sm { display: none; } }
 
 /* the dateline: today, the Hijri date, the season, in one line like an almanac's head */
-.dateline { margin: 10px auto 0; font-size: 14px; color: var(--ink-2); line-height: 1.7; min-height: 1.7em; }
+.dateline { margin: 20px auto 0; font-size: 14px; color: var(--ink-2); line-height: 1.7; min-height: 1.7em; }
 .dateline b { color: var(--ink); font-weight: 600; }
 .dateline .sep { margin-inline: 8px; color: var(--ink-3); }
 
@@ -48,50 +51,52 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 .section .lead { margin-top: 14px; }
 
 /* the almanac: the year as a dated table, the current season inked */
-.almanac-head, .row { display: grid; grid-template-columns: minmax(150px, 1.1fr) minmax(170px, 1.2fr) minmax(120px, 1.2fr) 2.2fr; gap: 18px; align-items: center; }
+.almanac-head, .row { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(262px, 1.5fr) minmax(110px, .9fr) 2.1fr; gap: 18px; align-items: center; }
 .almanac-head { margin-top: 36px; padding: 0 16px 10px; font-size: 12.5px; font-weight: 600; color: var(--ink-3); border-bottom: 1px solid var(--line); }
 .almanac { list-style: none; margin: 0; padding: 0; }
 .row { padding: 15px 16px; border-bottom: 1px solid var(--line); border-radius: 0; }
 .row h3 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px; line-height: 1.3; }
 .row .grp { display: block; font-size: 12.5px; color: var(--ink-3); margin-top: 2px; }
 .row .dates { font-size: 14.5px; color: var(--ink-2); line-height: 1.55; margin: 0; }
-.row .do { margin: 0; }
 .row .len { display: flex; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); margin: 0; }
 .row .len .bar { flex: 1 1 auto; min-width: 40px; }
 .row .len i { display: block; height: 10px; border-radius: 2px; background: var(--c); min-width: 6px; }
 .row .len .n { flex: none; white-space: nowrap; }
-.row .do { display: flex; gap: 8px; align-items: flex-start; font-size: 14.5px; line-height: 1.6; color: var(--ink); }
-.row .do .ic { width: 16px; height: 16px; flex: none; margin-top: 4px; color: var(--sadu); }
+.row .do { margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--ink); }
 .row.g-safari { --c: var(--sea); } .row.g-shita { --c: var(--night-2); } .row.g-rabi { --c: var(--spring); } .row.g-qaith { --c: var(--rutab); }
-.row.now { background: var(--ink); color: var(--on-ink); border-radius: 16px; border-color: transparent; margin: 6px 0; }
+.almanac .row.now { --c: color-mix(in srgb, var(--on-ink) 72%, transparent); background: var(--ink); color: var(--on-ink); border-radius: 16px; border-color: transparent; margin: 6px 0; }
 .row.now h3, .row.now .do, .row.now .dates, .row.now .len { color: var(--on-ink); }
 .row.now .grp { color: color-mix(in srgb, var(--on-ink) 70%, transparent); }
-.row.now .do .ic { color: var(--rutab); }
-.row.now .here { display: inline-block; margin-inline-start: 8px; padding: 1px 9px; border-radius: 999px; background: var(--sadu); color: #fff; font-size: 12px; font-weight: 700; vertical-align: middle; font-family: var(--font-body); }
+.row.now h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.row.now .grp { flex-basis: 100%; margin-top: 0; }
+.row.now .here { word-spacing: 0; padding: 1px 9px; border-radius: 999px; background: var(--here); color: var(--on-here); font-size: 12px; font-weight: 700; vertical-align: middle; font-family: var(--font-body); }
 .note { margin: 22px 0 0; font-size: 13.5px; color: var(--ink-3); line-height: 1.7; max-width: 70ch; }
 @media (max-width: 760px) {
   .almanac-head { display: none; }
+  .almanac { margin-top: 28px; }
   .row { grid-template-columns: 1fr 1fr; grid-template-areas: "name len" "dates dates" "do do"; gap: 6px 12px; padding: 16px 14px; }
   .row h3 { grid-area: name; } .row .len { grid-area: len; width: 110px; justify-self: end; } .row .dates { grid-area: dates; } .row .do { grid-area: do; margin-top: 4px; }
 }
 
-/* what it watches: a real screen beside prose, sides alternating */
-.watch { display: grid; gap: 22px; align-items: center; padding-block: clamp(26px, 4vw, 44px); border-top: 1px solid var(--line); }
+/* Reem Kufi sets Latin words tightly, as in base.css */
+:root[lang="en"] :is(.row h3, .faq-title, .dev-name) { word-spacing: var(--display-ws); }
+
+/* what it tracks: a real screen beside prose, sides alternating */
+.watch { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; align-items: center; padding-block: clamp(26px, 4vw, 44px); border-top: 1px solid var(--line); }
 .watch:first-of-type { margin-top: 36px; }
 .watch .shot { margin: 0; width: min(100%, 290px); justify-self: center; }
 .watch .shot img { display: block; width: 100%; height: auto; border-radius: 26px 26px 10px 10px; border: 1px solid var(--line); background: var(--surface); }
 .watch h3 { font-size: clamp(26px, 3vw, 34px); }
 .watch p { margin: 12px 0 0; font-size: 16.5px; line-height: 1.8; color: var(--ink-2); max-width: 54ch; }
 @media (min-width: 820px) {
-  .watch { grid-template-columns: 300px 1fr; gap: 56px; }
-  .watch:nth-of-type(even) { grid-template-columns: 1fr 300px; }
+  .watch { grid-template-columns: 300px minmax(0, 1fr); gap: 56px; }
+  .watch:nth-of-type(even) { grid-template-columns: minmax(0, 1fr) 300px; }
   .watch:nth-of-type(even) .shot { order: 2; }
 }
-.more-prose { margin: 36px 0 0; padding-top: 26px; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.85; color: var(--ink-2); max-width: 76ch; }
+.more-prose { margin: 36px 0 0; padding-top: 26px; border-top: 1px solid var(--line); font-size: 16px; line-height: 1.85; color: var(--ink-2); max-width: 74ch; }
 
 /* privacy: on the sand, as a statement */
-.privacy { background: var(--sand); max-width: none; border-radius: 0; }
-.privacy > * { max-width: 1120px; margin-inline: auto; }
+.privacy { background: var(--sand); max-width: none; padding-inline: max(var(--gutter), var(--column)); }
 .privacy h2 { color: var(--night); }
 .privacy-cols { display: grid; gap: 18px 40px; margin-top: 22px; }
 .privacy-cols p { margin: 0; font-size: 16px; line-height: 1.8; color: var(--night-2); }
@@ -104,11 +109,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 .faq summary::after { content: '+'; font-weight: 400; color: var(--night-2); flex: none; }
 .faq details[open] summary::after { content: '−'; }
 .faq p { margin: 0 0 16px; font-size: 15px; line-height: 1.75; color: var(--night-2); max-width: 70ch; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .privacy { background: #2A2F3E; } :root:not([data-theme="light"]) .privacy h2, :root:not([data-theme="light"]) .faq-title, :root:not([data-theme="light"]) .faq summary { color: var(--ink); } :root:not([data-theme="light"]) .privacy-cols p, :root:not([data-theme="light"]) .faq p, :root:not([data-theme="light"]) .faq summary::after { color: var(--ink-2); } :root:not([data-theme="light"]) .faq details { border-color: var(--line); } }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .privacy h2, :root:not([data-theme="light"]) .faq-title, :root:not([data-theme="light"]) .faq summary { color: var(--ink); } :root:not([data-theme="light"]) .privacy-cols p, :root:not([data-theme="light"]) .faq p, :root:not([data-theme="light"]) .faq summary::after { color: var(--ink-2); } :root:not([data-theme="light"]) .faq details { border-color: var(--line); } }
 
 /* devices */
 .devices { list-style: none; margin: 28px 0 0; padding: 0; }
-.devices li { display: grid; gap: 6px 24px; padding: 18px 0; border-top: 1px solid var(--line); align-items: center; }
+.devices li { display: grid; gap: 10px 24px; padding: 18px 0; border-top: 1px solid var(--line); align-items: center; }
 .devices li:last-child { border-bottom: 1px solid var(--line); }
 .dev-name { font-family: var(--font-display); font-weight: 600; font-size: 22px; color: var(--ink); }
 .dev-body { font-size: 15px; color: var(--ink-2); line-height: 1.6; }
@@ -122,3 +127,14 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 18px; }
 .foot-links a { color: var(--ink); font-weight: 500; font-size: 14px; }
 .copyright { margin: 14px 0 0; font-size: 13px; color: var(--ink-3); }
+
+/* the privacy policy: one reading column, Arabic then English */
+.policy { padding-block: clamp(36px, 5vw, 64px); }
+.policy article { max-width: 70ch; }
+.policy article + article { margin-top: 64px; padding-top: 56px; border-top: 1px solid var(--line); }
+.policy h1 { font-size: clamp(32px, 4.4vw, 46px); }
+.policy [lang="en"] h1 { word-spacing: .18em; }
+.policy h2 { margin: 36px 0 0; font-size: 21px; line-height: 1.4; max-width: none; }
+.policy p { margin: 8px 0 0; font-size: 16.5px; line-height: 1.85; color: var(--ink-2); }
+.policy .note { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
+.policy a { color: var(--ink); text-underline-offset: 4px; }

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
 <meta name="referrer" content="no-referrer">
-<title>نُوخذة | صيانة البيت والسيارة والاشتراكات على مواسم الخليج</title>
-<meta name="description" content="نُوخذة يذكرك بصيانة البيت والسيارة ويراقب اشتراكاتك، ومواعيده مضبوطة على سنة الخليج من سهيل إلى الكليبين، وبياناتك ما تطلع من جهازك.">
+<title>نوخذة | صيانة البيت والسيارة والاشتراكات على مواسم الخليج</title>
+<meta name="description" content="نوخذة يذكرك بصيانة البيت والسيارة ويراقب اشتراكاتك، ومواعيده مضبوطة على سنة الخليج من سهيل إلى الكليبين، وبياناتك ما تطلع من جهازك.">
 <link rel="canonical" href="https://nokhatha.3li.info/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nokhatha.3li.info/">
-<meta property="og:title" content="نُوخذة | Nokhatha">
+<meta property="og:title" content="نوخذة | Nokhatha">
 <meta property="og:description" content="صيانة البيت والسيارة والاشتراكات على مواسم الخليج | Home, car and subscription reminders set to the Gulf's seasons">
 <meta property="og:image" content="https://nokhatha.3li.info/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -25,22 +25,25 @@
 <link rel="stylesheet" href="assets/base.css">
 <link rel="stylesheet" href="site.css">
 <script type="module" src="site.js"></script>
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
 <a class="skip" href="#top" data-i18n="skip">انتقل للمحتوى</a>
 
 <header class="nav">
-  <a class="brand" href="#top" aria-label="نُوخذة" data-i18n-label="name">
-    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="assets/mark.svg#mark"/></svg>
-    <span data-i18n="name">نُوخذة</span>
+  <a class="brand" href="#top" aria-label="نوخذة" data-i18n-label="name">
+    <img class="mark" src="assets/mark.svg" alt="" width="34" height="34">
+    <span data-i18n="name">نوخذة</span>
   </a>
   <nav class="nav-links" aria-label="الأقسام" data-i18n-label="nav_label">
     <a href="#year" data-i18n="nav_year">السنة</a>
     <a href="#features" data-i18n="nav_features">شنو يتابع</a>
     <a href="#privacy" data-i18n="nav_privacy">الخصوصية</a>
     <a href="#platforms" data-i18n="nav_platforms">الأجهزة</a>
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن نوخذة</span><span data-l="en" lang="en">About</span></a>
   </nav>
   <div class="nav-end">
+    <button type="button" class="lang sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
     <button class="lang" type="button" data-lang-toggle>English</button>
     <a class="btn btn-primary btn-sm" href="app/" data-i18n="open_app">افتح التطبيق</a>
   </div>
@@ -51,11 +54,11 @@
 
   <section class="hero">
     <div class="hero-text">
-      <h1 class="display" data-i18n="hero_title">خلك نوخذة بيتك.</h1>
+      <h1 class="display" data-i18n="hero_title">خلك نوخذة بيتك</h1>
       <p class="lead" data-i18n="hero_lead">تذكيرات لصيانة البيت والسيارة ومراقبة الاشتراكات، كل موعد فيها مضبوط على سنة الخليج من سهيل إلى الكليبين، وكل شي محفوظ على جهازك.</p>
       <div class="cta">
         <a class="btn btn-primary" href="app/" data-i18n="open_app">افتح التطبيق</a>
-        <a class="btn" href="app/?sample" data-i18n="try_sample">جرّب ببيانات تجريبية</a>
+        <a class="btn" href="app/?sample" data-i18n="try_sample">جرب ببيانات تجريبية</a>
       </div>
     </div>
     <figure class="hero-dial">
@@ -67,9 +70,9 @@
   <div class="band band-home" aria-hidden="true"></div>
 
   <section id="year" class="section">
-    <h2 class="display" data-i18n="year_title">سنة الخليج، موسم موسم</h2>
-    <p class="lead" data-i18n="year_lead">أهل الخليج قسموا السنة من زمان إلى مواسم يعرفون منها الحر والبرد والمطر والرياح، ونُوخذة يبني مواعيده عليها، فالمكيفات قبل الكنة والسطح قبل الوسم والسيارة قبل القيظ.</p>
-    <div class="almanac-head" aria-hidden="true"><span data-i18n="col_season">الموسم</span><span data-i18n="col_dates">من وإلى</span><span data-i18n="col_length">المدة</span><span data-i18n="col_do">اللي يسوّيه البيت</span></div>
+    <h2 class="display" data-i18n="year_title">سنة الخليج بمواسمها</h2>
+    <p class="lead" data-i18n="year_lead">أهل الخليج قسموا السنة من زمان إلى مواسم يعرفون منها الحر والبرد والمطر والرياح، ونوخذة يبني مواعيده عليها، فالمكيفات قبل الكنة والسطح قبل الوسم والسيارة قبل القيظ.</p>
+    <div class="almanac-head" aria-hidden="true"><span data-i18n="col_season">الموسم</span><span data-i18n="col_dates">من وإلى</span><span data-i18n="col_length">المدة</span><span data-i18n="col_do">اللي يسويه البيت</span></div>
     <ol id="seasons" class="almanac"></ol>
     <p class="note" data-i18n="year_note">أسماء المواسم وبداياتها على التقويم المتداول في الكويت والخليج الذي يبدأ السنة بطلوع سهيل في 24 أغسطس، وقد تختلف البداية يوم أو يومين من منطقة لمنطقة.</p>
   </section>
@@ -78,10 +81,10 @@
 
   <section id="features" class="section">
     <h2 class="display" data-i18n="features_title">شنو يتابع لك</h2>
-    <p class="lead" data-i18n="features_lead">كل مهمة تقول لك متى وليش بلهجتنا، وتقدر تخلّصها بضغطة أو تأجلها أو تغيّر مدتها.</p>
+    <p class="lead" data-i18n="features_lead">كل مهمة تقول لك متى وليش بلهجتنا، وتقدر تخلصها بضغطة أو تأجلها أو تغير مدتها.</p>
 
     <article class="watch">
-      <figure class="shot"><img src="assets/shots/ar-today.webp" data-shot="today" width="824" height="1180" alt="شاشة اليوم في نُوخذة" data-i18n-alt="shot_today" loading="lazy"></figure>
+      <figure class="shot"><img src="assets/shots/ar-today.webp" data-shot="today" width="824" height="1180" alt="شاشة اليوم في نوخذة" data-i18n-alt="shot_today" loading="lazy"></figure>
       <div class="watch-text">
         <h3 class="display" data-i18n="home_title">البيت</h3>
         <p data-i18n="home_body">فلاتر المكيفات كل شهر وكل أسبوعين بالقيظ والبوارح، وغسيل المكيفات قبل الصيف، والتانكي والفلتر والسخان والسطح والشفاط والحشرات وكاشف الدخان والطفاية، وقائمة لكل بيت وشاليه ومزرعة، وقبل رمضان بأسبوعين قائمة تجهيز البيت.</p>
@@ -89,15 +92,15 @@
     </article>
 
     <article class="watch">
-      <figure class="shot"><img src="assets/shots/ar-car.webp" data-shot="car" width="824" height="1180" alt="شاشة السيارة في نُوخذة" data-i18n-alt="shot_car" loading="lazy"></figure>
+      <figure class="shot"><img src="assets/shots/ar-car.webp" data-shot="car" width="824" height="1180" alt="شاشة السيارة في نوخذة" data-i18n-alt="shot_car" loading="lazy"></figure>
       <div class="watch-text">
         <h3 class="display" data-i18n="car_title">السيارة</h3>
-        <p data-i18n="car_body">الزيت والفلاتر على الكيلو أو الوقت أيهما أقرب، والعداد يتقدّر من قراءاتك، والتواير والبطارية ومكيف السيارة قبل القيظ، وعمر التواير من رمز صنعها، ولما يقرب موعد الدفتر يطلع لك مسار التجديد بالترتيب الصحيح لدولتك بروابطه الرسمية، وضغطة وحدة في الآخر تضبط مواعيد الدفتر والتأمين والفحص.</p>
+        <p data-i18n="car_body">الزيت والفلاتر على الكيلو أو الوقت أيهما أقرب، والعداد يتقدر من قراءاتك، والتواير والبطارية ومكيف السيارة قبل القيظ، وعمر التواير من رمز صنعها، ولما يقرب موعد الدفتر تطلع لك خطوات التجديد بترتيبها في دولتك مع روابطها الرسمية، وضغطة وحدة في الآخر تضبط مواعيد الدفتر والتأمين والفحص.</p>
       </div>
     </article>
 
     <article class="watch">
-      <figure class="shot"><img src="assets/shots/ar-subs.webp" data-shot="subs" width="824" height="1180" alt="شاشة الاشتراكات في نُوخذة" data-i18n-alt="shot_subs" loading="lazy"></figure>
+      <figure class="shot"><img src="assets/shots/ar-subs.webp" data-shot="subs" width="824" height="1180" alt="شاشة الاشتراكات في نوخذة" data-i18n-alt="shot_subs" loading="lazy"></figure>
       <div class="watch-text">
         <h3 class="display" data-i18n="subs_title">الاشتراكات</h3>
         <p data-i18n="subs_body">تشوف كم تدفع بالشهر وبالسنة، وقبل كل تجديد نسألك إذا للحين تستخدمه فتلغي اللي ما تحتاجه قبل ما ينسحب المبلغ، والفترة التجريبية ما تنقلب مدفوعة بدون ما تدري.</p>
@@ -105,24 +108,24 @@
     </article>
 
     <article class="watch">
-      <figure class="shot"><img src="assets/shots/ar-docs.webp" data-shot="docs" width="824" height="1180" alt="شاشة الأوراق في نُوخذة" data-i18n-alt="shot_docs" loading="lazy"></figure>
+      <figure class="shot"><img src="assets/shots/ar-docs.webp" data-shot="docs" width="824" height="1180" alt="شاشة الأوراق في نوخذة" data-i18n-alt="shot_docs" loading="lazy"></figure>
       <div class="watch-text">
         <h3 class="display" data-i18n="docs_title">الأوراق</h3>
-        <p data-i18n="docs_body">البطاقة والجواز والرخصة والإقامة والضمان الصحي لك وللعائلة والعمالة، كل ورقة بمهلتها، والإقامة تذكّرك قبل شهرين والجواز قبل ستة، و"قبلها لازم" يذكّرك بالضمان الصحي قبل الإقامة، ونحفظ الاسم والتاريخ بس بدون أرقام.</p>
+        <p data-i18n="docs_body">البطاقة والجواز والرخصة والإقامة والضمان الصحي لك وللعائلة والعمالة، كل ورقة بمهلتها، والإقامة تذكرك قبل شهرين والجواز قبل ستة، و«قبلها لازم» يذكرك بالضمان الصحي قبل الإقامة، ونحفظ الاسم والتاريخ بس بدون أرقام.</p>
       </div>
     </article>
 
-    <p class="more-prose" data-i18n="features_more">وغيرها: تنبيهات الغبار والمطر والحر لمنطقتك مع درجة الحرارة، والغبار يتقاس على المعتاد عندك مو على رقم ثابت، والضمانات بصورة الفاتورة، ودفتر الفنيين بالاتصال والواتساب جنب مهامهم، وقائمة قبل سفرة الصيف، ومصاريف السنة، والتاريخ الهجري وعدّاد رمضان والعيدين وحول زكاتك، وأي مهمة تقدر ترسلها لمن يخصه برسالة جاهزة، وأي شي ثاني تبي تتابعه مثل الطراد والمولد والمسبح والمخيم.</p>
+    <p class="more-prose" data-i18n="features_more">وغيرها: تنبيهات الغبار والمطر والحر لمنطقتك مع درجة الحرارة، والغبار يتقاس على المعتاد عندك مو على رقم ثابت، والضمانات بصورة الفاتورة، ودفتر الفنيين بالاتصال والواتساب جنب مهامهم، وقائمة قبل سفرة الصيف، ومصاريف السنة، والتاريخ الهجري وعداد رمضان والعيدين وحول زكاتك، وأي مهمة تقدر ترسلها للي بيسويها برسالة جاهزة، وأي شي ثاني تبي تتابعه مثل الطراد والمولد والمسبح والمخيم.</p>
   </section>
 
   <div class="band band-subs" aria-hidden="true"></div>
 
   <section id="privacy" class="section privacy">
-    <h2 class="display" data-i18n="privacy_title">بياناتك ما تطلع من جهازك.</h2>
+    <h2 class="display" data-i18n="privacy_title">بياناتك ما تطلع من جهازك</h2>
     <div class="privacy-cols">
-      <p data-i18n="p1_body">ما تحتاج حساب، لأن المهام والاشتراكات وصور الفواتير محفوظة في جهازك والمواعيد تنحسب عليه، فما يوصلنا منها شي، ولا في إحصاء ولا إعلانات تراقب استخدامك، والتطبيق يشتغل بدون إنترنت بعد أول فتح.</p>
-      <p data-i18n="p2_body">النسخة الاحتياطية تنشفّر بـ AES-256-GCM بمفتاح مشتق من كلمة سرك، فما يقدر يفتحها أحد غيرك، وتقدر تبعثها لأهل البيت أو لجهازك الثاني وتفتح عندهم بنفس الكلمة.</p>
-      <p data-i18n="p3_body">التطبيق مقفول على نفسه، فسياسة أمان المحتوى تمنعه من الاتصال بأي موقع إلا خدمة الطقس إذا فعّلتها بنفسك، وحتى وقتها ما يرسل إلا موقع تقريبي لمنطقتك.</p>
+      <p data-i18n="p1_body">ما تحتاج حساب، لأن المهام والاشتراكات وصور الفواتير محفوظة في جهازك والمواعيد تنحسب عليه، فما يوصلنا منها شي، ولا في إحصاء ولا إعلانات تراقب استخدامك، والتطبيق يشتغل بدون إنترنت بعد أول مرة تفتحه.</p>
+      <p data-i18n="p2_body">النسخة الاحتياطية تنشفر بـ AES-256-GCM بمفتاح مشتق من كلمة سرك، فما يقدر يفتحها أحد غيرك، وتقدر تبعثها لأهل البيت أو لجهازك الثاني وتفتح عندهم بالكلمة نفسها.</p>
+      <p data-i18n="p3_body">التطبيق مقفول على نفسه، فسياسة أمان المحتوى تمنعه من الاتصال بأي موقع إلا خدمة الطقس إذا فعلتها بنفسك، وحتى وقتها ما يرسل إلا موقع تقريبي لمنطقتك.</p>
     </div>
 
     <h3 class="faq-title" data-i18n="faq_title">أسئلة متكررة</h3>
@@ -130,8 +133,8 @@
       <details><summary data-i18n="q1">بدون حساب، وين تنحفظ بياناتي؟</summary><p data-i18n="a1">داخل جهازك في مساحة المتصفح أو التطبيق، وما تطلع منه لأي مكان فما نحتاج نعرف منو أنت.</p></details>
       <details><summary data-i18n="q2">بدون سيرفر، شلون يتابع مواعيدي ويذكرني؟</summary><p data-i18n="a2">جهازك نفسه يحسب المواعيد من آخر مرة سجلت فيها كل مهمة ومن مواسم الخليج، فتشوف المستحق أول ما تفتح، والتنبيهات تطلع من الجهاز نفسه.</p></details>
       <details><summary data-i18n="q3">شنو يعني بلا تتبع؟</summary><p data-i18n="a3">يعني ما في أدوات إحصاء ولا إعلانات تراقب شنو تسوي، فما نعرف منو يستخدم التطبيق ولا شنو يسجل فيه.</p></details>
-      <details><summary data-i18n="q4">إذا غيرت تلفوني أو مسحت بيانات المتصفح؟</summary><p data-i18n="a4">بياناتك تروح لأن ما في نسخة منها عند أحد، فاحفظ نسخة احتياطية مشفّرة من الإعدادات واسترجعها على الجهاز الجديد.</p></details>
-      <details><summary data-i18n="q5">تنبيهات الطقس شلون تعرف منطقتي؟</summary><p data-i18n="a5">تختار منطقتك من القائمة أو تسمح للتطبيق يعرف موقعك، ونقرّب الموقع لحوالي 10 كيلو قبل ما نرسله لخدمة الطقس.</p></details>
+      <details><summary data-i18n="q4">إذا غيرت تلفوني أو مسحت بيانات المتصفح؟</summary><p data-i18n="a4">بياناتك تروح لأن ما في نسخة منها عند أحد، فاحفظ نسخة احتياطية مشفرة من الإعدادات واسترجعها على الجهاز الجديد.</p></details>
+      <details><summary data-i18n="q5">تنبيهات الطقس شلون تعرف منطقتي؟</summary><p data-i18n="a5">تختار منطقتك من القائمة أو تسمح للتطبيق يعرف موقعك، ونقرب الموقع لحوالي 10 كيلو قبل ما نرسله لخدمة الطقس.</p></details>
     </div>
   </section>
 
@@ -139,11 +142,11 @@
 
   <section id="platforms" class="section">
     <h2 class="display" data-i18n="platforms_title">على أجهزتك</h2>
-    <p class="lead" data-i18n="platforms_lead">نفس المحرك ونفس المواعيد على كل جهاز، ونفس ملف النسخة الاحتياطية ينفتح في كل نسخة.</p>
+    <p class="lead" data-i18n="platforms_lead">المواعيد وحدة على كل جهاز، وملف النسخة الاحتياطية ينفتح في أي نسخة.</p>
     <ul class="devices">
       <li><span class="dev-name" data-i18n="web_title">تطبيق الويب</span><span class="dev-body" data-i18n="web_body">يشتغل على أي جهاز، وتقدر تثبته على شاشتك الرئيسية.</span><a class="btn btn-primary" href="app/" data-i18n="open_app">افتح التطبيق</a></li>
-      <li><span class="dev-name" data-i18n="ios_title">آيفون</span><span class="dev-body" data-i18n="ios_body">مع تنبيهات الجهاز والطقس والنسخة الاحتياطية المشفّرة.</span><a class="btn" href="https://apps.apple.com/app/id6816176052" rel="noopener noreferrer" data-i18n="ios_get">على App Store</a></li>
-      <li><span class="dev-name" data-i18n="android_title">أندرويد</span><span class="dev-body" data-i18n="android_body">مع تنبيهات الجهاز وودجت للشاشة الرئيسية.</span><span class="soon" data-i18n="android_soon">قريباً على Google Play</span></li>
+      <li><span class="dev-name" data-i18n="ios_title">آيفون</span><span class="dev-body" data-i18n="ios_body">مع تنبيهات الجهاز والطقس والنسخة الاحتياطية المشفرة.</span><a class="btn" href="https://apps.apple.com/app/id6816176052" rel="noopener noreferrer" data-i18n="ios_get">على App Store</a></li>
+      <li><span class="dev-name" data-i18n="android_title">أندرويد</span><span class="dev-body" data-i18n="android_body">مع تنبيهات الجهاز وودجت للشاشة الرئيسية.</span><span class="soon" data-i18n="android_soon">قريبا على Google Play</span></li>
     </ul>
   </section>
 </main>
@@ -151,10 +154,44 @@
 <footer class="foot">
   <p class="meaning" data-i18n="meaning">النوخذة ربان سفينة الغوص والمسؤول عن كل شي فيها، وهذا التطبيق يخليك نوخذة بيتك.</p>
   <nav class="foot-links" aria-label="روابط" data-i18n-label="links_label">
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن نوخذة</span><span data-l="en" lang="en">About</span></a>
     <a href="privacy/" data-i18n="privacy_link">سياسة الخصوصية</a>
     <a href="https://3li.info" rel="noopener noreferrer">3li.info</a>
   </nav>
   <p class="copyright" data-i18n="copyright">© 2026 علي العنزي</p>
 </footer>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">نوخذة عمل مستقل لعلي العنزي ولا يمثل جهة حكومية ولا شركة، ومدد الصيانة فيه إرشادية فيقدم عليها كتيب جهازك أو سيارتك ورأي الفني، ومواعيد التجديد وشروطه مرجعها الجهة الرسمية.</span><span data-l="en" lang="en" dir="ltr">Nokhatha is independent work by Ali AlEnezi and represents no government body or company. Its maintenance intervals are a guide, so the manual of your device or car and your technician come first. For renewal dates and conditions, rely on the official body.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at=".cta" hidden><h2><span data-l="ar" lang="ar" dir="rtl">جربه قبل أن تسجل</span><span data-l="en" lang="en" dir="ltr">Try it first</span></h2><p><span data-l="ar" lang="ar" dir="rtl">الزر الثاني يفتح التطبيق ببيانات تجريبية، فترى كيف يعمل قبل أن تدخل بياناتك.</span><span data-l="en" lang="en" dir="ltr">The second button opens the app with sample data, so you see it working before you enter anything of your own.</span></p></div>
+      <div class="sq-step" data-at="#hero-dial" hidden><h2><span data-l="ar" lang="ar" dir="rtl">السنة في دائرة</span><span data-l="en" lang="en" dir="ltr">The year as a dial</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اللؤلؤة في الأعلى هي اليوم، وتمشي السنة بعدها مع عقارب الساعة، وكل نقطة موعد صيانة.</span><span data-l="en" lang="en" dir="ltr">The pearl at the top is today and the year runs clockwise from it. Each dot is a seasonal job.</span></p></div>
+      <div class="sq-step" data-at="#seasons .now" hidden><h2><span data-l="ar" lang="ar" dir="rtl">موسم اليوم</span><span data-l="en" lang="en" dir="ltr">The season we are in</span></h2><p><span data-l="ar" lang="ar" dir="rtl">أول سطر هو الموسم الذي نحن فيه، وبعده بقية المواسم بترتيبها ومعها ما يحتاج إليه البيت.</span><span data-l="en" lang="en" dir="ltr">The first row is today’s season. The rest of the year follows in order, with what the house needs in each.</span></p></div>
+      <div class="sq-step" data-at="#features .watch" hidden><h2><span data-l="ar" lang="ar" dir="rtl">ما يتابعه لك</span><span data-l="en" lang="en" dir="ltr">What it tracks</span></h2><p><span data-l="ar" lang="ar" dir="rtl">هذه شاشات من التطبيق نفسه، وبجانب كل شاشة ما يذكرك به فيها.</span><span data-l="en" lang="en" dir="ltr">These are screens of the app itself, each beside what it reminds you about.</span></p></div>
+      <div class="sq-step" data-at=".privacy-cols" hidden><h2><span data-l="ar" lang="ar" dir="rtl">ما يبقى في جهازك</span><span data-l="en" lang="en" dir="ltr">What stays on your device</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اقرأ هنا أين تحفظ بياناتك، وما الذي يرسله التطبيق إذا طلبت الطقس.</span><span data-l="en" lang="en" dir="ltr">Where your data is kept, and what the app sends if you ask it for the weather.</span></p></div>
+      <div class="sq-step" data-at=".devices" hidden><h2><span data-l="ar" lang="ar" dir="rtl">على أي جهاز</span><span data-l="en" lang="en" dir="ltr">On your devices</span></h2><p><span data-l="ar" lang="ar" dir="rtl">افتحه في المتصفح أو نزله لآيفون، أما نسخة أندرويد فلم تنشر بعد.</span><span data-l="en" lang="en" dir="ltr">Open it in the browser or get the iPhone app. The Android app is not published yet.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="nokhatha-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>

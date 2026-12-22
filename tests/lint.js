@@ -26,7 +26,7 @@ const textFiles = files.filter((f) => !BINARY.has(extname(f).toLowerCase()));
 
 /* ------------------------------------------------------- writing rules */
 
-const THIRD_PARTY = /^docs\/assets\/fonts\/OFL-/;
+const THIRD_PARTY = /^docs\/(?:assets\/fonts\/OFL-|about\/fonts\/OFL)/;
 const FORBIDDEN = new RegExp(['cla' + 'ude', 'anth' + 'ropic'].join('|'), 'i');
 for (const f of textFiles) {
   const r = rel(f);
@@ -179,9 +179,13 @@ for (const page of ['docs/index.html', 'docs/app/index.html', 'docs/privacy/inde
 }
 // The app may reach exactly these hosts and nothing else. The two weather hosts are opt-in.
 const HOSTS = new Set(['wa.me', 'github.com', '3li.info', 'nokhatha.3li.info', 'apps.apple.com', 'play.google.com', 'open-meteo.com', 'api.open-meteo.com', 'air-quality-api.open-meteo.com', 'www.w3.org']);
+// The About page also links to the paper and to the list of tools.
+const ABOUT_HOSTS = new Set(['www.researchgate.net', 'github.3li.info']);
 for (const f of textFiles.filter((x) => /^docs\/.*\.(js|html)$/.test(rel(x)))) {
+  const about = rel(f).startsWith('docs/about/');
   for (const m of readFileSync(f, 'utf8').matchAll(/https?:\/\/([a-z0-9.-]+)/gi)) {
-    if (!HOSTS.has(m[1].toLowerCase())) bad(`${rel(f)}: refers to ${m[1]}, which is not on the allowed list`);
+    const host = m[1].toLowerCase();
+    if (!HOSTS.has(host) && !(about && ABOUT_HOSTS.has(host))) bad(`${rel(f)}: refers to ${m[1]}, which is not on the allowed list`);
   }
 }
 const csp = (page) => /content="(default-src[^"]+)"/.exec(read(page))[1];
