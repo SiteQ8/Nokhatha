@@ -138,3 +138,4 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; overflow-x: clip; }
 .policy p { margin: 8px 0 0; font-size: 16.5px; line-height: 1.85; color: var(--ink-2); }
 .policy .note { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
 .policy a { color: var(--ink); text-underline-offset: 4px; }
+.policy .whole { white-space: nowrap; }

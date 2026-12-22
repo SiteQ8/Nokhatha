@@ -9,6 +9,8 @@ const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (v[k] ?? ''));
+// A name with a hyphen in it, Al-Kulaibain or AES-256-GCM, never breaks across two lines.
+const whole = (s) => s.replace(/(\w)-(?=\w)/g, '$1-\u2060');
 const todayISO = () => {
   const d = new Date();
   return E.toISO(d.getFullYear(), d.getMonth() + 1, d.getDate());
@@ -52,7 +54,7 @@ function applyText() {
   html.dir = lang === 'ar' ? 'rtl' : 'ltr';
   for (const el of $$('[data-i18n]')) {
     const v = lang === 'ar' ? AR.text[el.dataset.i18n] : EN[el.dataset.i18n];
-    if (v != null) el.textContent = v;
+    if (v != null) el.textContent = whole(v);
   }
   for (const el of $$('[data-i18n-alt]')) el.alt = (lang === 'ar' ? AR.alt : EN)[el.dataset.i18nAlt] || el.alt;
   for (const el of $$('[data-i18n-label]')) el.setAttribute('aria-label', (lang === 'ar' ? AR.label : EN)[el.dataset.i18nLabel] || '');
@@ -70,7 +72,9 @@ function renderDial() {
   const y = E.parseISO(today).y;
   const cur = E.seasonAt(today, SEA.seasons);
   const nm = (id) => S[id][lang];
-  const dates = `${E.formatDate(cur.start, lang, y)} ${DYN[lang].to} ${E.formatDate(E.addDays(cur.next, -1), lang, y)}`;
+  // Short dates here so the line stays clear of the dots, the table below has them in full.
+  const short = (iso) => E.formatDate(iso, lang).replace(/([A-Z][a-z]{2})[a-z]+/, '$1');
+  const dates = `${short(cur.start)} ${DYN[lang].to} ${short(E.addDays(cur.next, -1))}`;
   const left = fill(DYN[lang].left, { n: days(cur.daysLeft), next: nm(cur.nextId) });
   // The seasonal jobs of the year, from the same templates the app uses.
   const dots = TASKS.templates
@@ -82,7 +86,7 @@ function renderDial() {
     });
   $('#hero-dial').innerHTML = dialSVG({
     today, seasons: SEA.seasons, groups: SEA.groups, lang, dots, mode: 'labeled', id: 'hero',
-    center: { title: nm(cur.id), line1: dates, line2: left, aria: `${nm(cur.id)}، ${left}` },
+    center: { title: nm(cur.id), line1: dates, line2: left, aria: `${nm(cur.id)}${lang === 'ar' ? '،' : ','} ${left}` },
   });
   $('#hero-caption').innerHTML = `<small>${esc(DYN[lang].dots)}</small>`;
 }
