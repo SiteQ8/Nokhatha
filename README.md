@@ -1,27 +1,24 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Nokhatha">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> نوخذة | Nokhatha
 
-# نوخذة | Nokhatha
+<!-- film -->
+![Nine seconds of Nokhatha: the filters of the air conditioners are late, they are ticked off and get a new date, then the yearly wash is opened, which is due twenty-eight days before Al-Kinna](docs/about/flow-en.gif)
 
-<p align="center">
-  <a href="https://nokhatha.3li.info">nokhatha.3li.info</a> &nbsp;&nbsp;
-  <a href="https://nokhatha.3li.info/app/">افتح التطبيق | Open the app</a> &nbsp;&nbsp;
-  <a href="https://github.com/SiteQ8/Nokhatha/actions/workflows/test.yml"><img src="https://github.com/SiteQ8/Nokhatha/actions/workflows/test.yml/badge.svg" alt="tests" align="center"></a>
-</p>
+Reminders for your home and car, set by the seasons of the Gulf.
 
-<p align="center">
-  <img src="docs/assets/shots/ar-today.webp" width="240" alt="شاشة اليوم">
-  <img src="docs/assets/shots/ar-home.webp" width="240" alt="شاشة البيت">
-  <img src="docs/assets/shots/ar-subs.webp" width="240" alt="شاشة الاشتراكات">
-</p>
+**[Open it](https://nokhatha.3li.info/)** | [How it works](https://nokhatha.3li.info/about/en/) | [بالعربية](#بالعربي)
+<!-- /film -->
 
 <div dir="rtl">
+
+## بالعربي
+
+<!-- film-ar -->
+![تسع ثوان من نوخذة: تنظيف الفلاتر فات موعده فيسجل ويأخذ موعدا جديدا، ثم يفتح غسيل المكيفات وموعده قبل الكنة بثمانية وعشرين يوما](docs/about/flow.gif)
+
+يذكرك بصيانة البيت والسيارة على مواسم الخليج العربي.
+
+**[افتحها](https://nokhatha.3li.info/)** | [شرحها](https://nokhatha.3li.info/about/)
+<!-- /film-ar -->
 
 النوخذة ربان سفينة الغوص والمسؤول عن كل شي فيها من الطاقم إلى المؤونة إلى الطريق، ونوخذة تطبيق يخليك نوخذة بيتك، فيذكرك بصيانة البيت والسيارة ويراقب اشتراكاتك وأوراقك، وكل مواعيده مبنية على سنة الخليج العربي من سهيل إلى الكليبين بدل تقويم عام ما يعرف حرنا ولا بوارحنا، وتقدر تستخدمه في الكويت والسعودية والإمارات وقطر والبحرين وعمان بعملتك ورمز دولتك.
 
@@ -151,6 +148,8 @@ cd docs && python3 -m http.server 8000
 npm test
 ```
 
+[![tests](https://github.com/SiteQ8/Nokhatha/actions/workflows/test.yml/badge.svg)](https://github.com/SiteQ8/Nokhatha/actions/workflows/test.yml)
+
 `tests/vectors.json` holds values worked out by hand from the calendar, and the iPhone and Android versions are tested against the same file. The runner then checks thousands of dates for structural properties, and `tests/lint.js` enforces the project rules.
 
 <!-- about -->
@@ -173,4 +172,4 @@ Nokhatha reminds you to look after your home and car and to renew subscriptions 
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Ali AlEnezi. The fonts Reem Kufi and IBM Plex Sans Arabic are under the SIL Open Font License, included in `docs/assets/fonts`.
+[MIT](LICENSE) © 2026 Ali AlEnezi. The fonts are under the SIL Open Font License, which stands beside them in `docs/assets/fonts` and `docs/about/fonts`.

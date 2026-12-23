@@ -179,8 +179,8 @@ for (const page of ['docs/index.html', 'docs/app/index.html', 'docs/privacy/inde
 }
 // The app may reach exactly these hosts and nothing else. The two weather hosts are opt-in.
 const HOSTS = new Set(['wa.me', 'github.com', '3li.info', 'nokhatha.3li.info', 'apps.apple.com', 'play.google.com', 'open-meteo.com', 'api.open-meteo.com', 'air-quality-api.open-meteo.com', 'www.w3.org']);
-// The About page also links to the paper and to the list of tools.
-const ABOUT_HOSTS = new Set(['www.researchgate.net', 'github.3li.info']);
+// The page about the app also links to the two books and to the list of tools.
+const ABOUT_HOSTS = new Set(['gulfcyber.3li.info', 'cyberingulf.3li.info', 'github.3li.info']);
 for (const f of textFiles.filter((x) => /^docs\/.*\.(js|html)$/.test(rel(x)))) {
   const about = rel(f).startsWith('docs/about/');
   for (const m of readFileSync(f, 'utf8').matchAll(/https?:\/\/([a-z0-9.-]+)/gi)) {

@@ -1,70 +1,40 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<!-- head -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<title>عن نوخذة</title>
-<meta name="description" content="نوخذة يذكرك بصيانة البيت والسيارة وبتجديد الاشتراكات والأوراق، ومواعيده مضبوطة على مواسم الخليج العربي من سهيل إلى الكليبين.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>نوخذة | سنة بيتك وسيارتك على مواسم الخليج</title>
+<meta name="description" content="يذكرك بصيانة البيت والسيارة على مواسم الخليج العربي.">
 <meta name="author" content="علي العنزي">
 <link rel="canonical" href="https://nokhatha.3li.info/about/">
 <link rel="alternate" hreflang="ar" href="https://nokhatha.3li.info/about/">
 <link rel="alternate" hreflang="en" href="https://nokhatha.3li.info/about/en/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="عن نوخذة">
-<meta property="og:description" content="نوخذة يذكرك بصيانة البيت والسيارة وبتجديد الاشتراكات والأوراق، ومواعيده مضبوطة على مواسم الخليج العربي من سهيل إلى الكليبين.">
+<meta property="og:title" content="نوخذة | سنة بيتك وسيارتك على مواسم الخليج">
+<meta property="og:description" content="يذكرك بصيانة البيت والسيارة على مواسم الخليج العربي.">
 <meta property="og:url" content="https://nokhatha.3li.info/about/">
-<meta property="og:image" content="https://nokhatha.3li.info/about/share.jpg">
+<meta property="og:image" content="https://nokhatha.3li.info/about/share-ar.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eef2f5">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
-<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="page.css">
+<script src="film.js" defer></script>
+<script src="nokhatha-today.js" defer></script>
+<!-- /head -->
 </head>
-<body>
-<a class="skip" href="#main">انتقل إلى المحتوى</a>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="../"><img src="mark.svg" width="44" height="44" alt=""><span>نوخذة</span></a>
-    <div class="ends">
-      <a class="lang" href="en/" lang="en" hreflang="en">English</a>
-      <a class="open" href="../">افتح نوخذة</a>
-    </div>
-  </div>
-</header>
-<main id="main">
-  <section class="head">
-    <div class="wrap">
-      <div class="say">
-        <h1>عن <span class="name">نوخذة</span></h1>
-        <p class="lead">نوخذة يذكرك بصيانة البيت والسيارة وبتجديد الاشتراكات والأوراق، ومواعيده مضبوطة على مواسم الخليج العربي من سهيل إلى الكليبين.</p>
-        <p class="lead">تحسب المواعيد على جهازك، ونسخ الويب وآيفون وأندرويد تختبر كلها على قيم واحدة فلا يختلف موعد بين جهاز وآخر.</p>
-        <p class="actions"><a class="btn" href="../">افتح نوخذة</a></p>
-      </div>
-      <div class="stage alone">
-        <a class="screen" href="../" tabindex="-1" aria-hidden="true"><img src="shot-ar.webp" width="1200" height="750" alt=""></a>
-      </div>
-    </div>
-  </section>
-  <section class="who" aria-labelledby="author">
-    <div class="wrap">
-      <div class="who-head">
-        <img class="who-face" src="author.webp" width="440" height="440" alt="علي العنزي" loading="lazy">
-        <h2 id="author">علي العنزي</h2>
-        <p>مهندس وقيادي في أمن المعلومات في الكويت</p>
-        <p><a href="https://3li.info" rel="author" dir="ltr">3li.info</a></p>
-      </div>
-      <dl class="who-facts"><div><dt>هندسة الأمن</dt><dd>يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت.</dd></div><div><dt>اللجان</dt><dd>يرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.</dd></div><div><dt>مجلس الإدارة</dt><dd>عضو سابق في مجلس إدارة إحدى كبرى شركات تقنية المعلومات في الكويت.</dd></div><div><dt>التعليم</dt><dd>درجتا ماجستير من جامعة الكويت في تقنية المعلومات وفي علم المكتبات والمعلومات.</dd></div><div><dt>الأبحاث</dt><dd><a href="https://www.researchgate.net/publication/384449388">أوراق منشورة عن تطبيق الضوابط الأمنية في المؤسسات الكويتية.</a></dd></div><div><dt>الأدوات</dt><dd><a href="https://github.com/SiteQ8">أدوات في الأمن السيبراني تخدم دول الخليج العربي، وشيفرتها منشورة على GitHub.</a></dd></div></dl>
-    </div>
-  </section>
+<body class="f-app">
+<a class="skip" href="#year">انتقل إلى السنة</a>
+<header class="bar"><div class="wrap"><a class="who" href="https://github.3li.info/ar/">أدوات علي العنزي</a><nav><a class="code" href="https://github.com/SiteQ8/Nokhatha">الشيفرة</a><a href="en/" lang="en" hreflang="en">English</a><a class="go" href="../app/">افتح نوخذة</a></nav></div></header>
+<main>
+  <div class="hero wrap"><div><h1>نوخذة</h1><p class="ask">يذكرك بصيانة البيت والسيارة في وقتها من سنة الخليج، فيأتي غسيل المكيفات قبل الكنة، وفحص السطح قبل الوسم، والسخان قبل برد المربعانية.</p><p class="ways"><a class="btn" href="../app/">افتح نوخذة</a><a class="btn line" href="../app/?sample">جربه على بيت جاهز</a><a class="btn line" href="https://apps.apple.com/app/id6816176052">نزله على آيفون</a></p></div><figure class="film"><video src="flow.mp4" poster="flow.jpg" data-phone="flow-phone" width="1600" height="1056" loop muted playsinline preload="metadata" aria-label="تسع ثوان من نوخذة: تنظيف الفلاتر فات موعده فيسجل ويأخذ موعدا جديدا، ثم يفتح غسيل المكيفات وموعده قبل الكنة بثمانية وعشرين يوما"></video><button type="button" hidden></button><figcaption>بيت تجريبي في صباح من ديسمبر، فلاتر مكيفاته متأخرة فتسجل ويأتي موعدها التالي، أما الغسيل السنوي فموعده من الموسم.</figcaption></figure></div>
+  <section class="s wrap" id="year"><h2>سنة الخليج وما يطلبه منك كل موسم</h2><p>تبدأ السنة بطلوع سهيل في 24 أغسطس وتنتهي بالكليبين، وارتفاع كل موسم هنا بعدد أيامه، والخط الأبيض العريض عمل من أعمال البيت أو السيارة في يومه، أما الخطوط القصيرة على الحافة فمواعيد تنظيف فلاتر المكيفات، وعددها 16 في السنة، سبعة منها في حر الصيف وحده.</p><p class="today" id="today" data-left="اليوم {d}، في {s}، وبقي {n} على {t}." data-days="|يوم واحد|يومان|أيام|يوما" data-months="يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر" hidden></p>
+    <div class="year"><ol><li class="ga x9e130a" data-id="suhail" data-start="08-24"><svg preserveAspectRatio="none" viewBox="0 0 44 52" class="d" aria-hidden="true"><rect width="44" height="52"/><path class="f" d="M0 0.5H12"/><path class="f" d="M0 14.5H12"/><path class="f" d="M0 28.5H12"/><path class="w" d="M12 31.5H44"/><path class="w" d="M12 38.5H44"/></svg><p><b>سهيل</b> <span class="d">24 أغسطس</span></p> <p class="g">يبرد الليل وينكسر الحر</p> <p class="j"><span><b>24 سبتمبر</b> المزاريب وعزل السطح</span> <span><b>1 أكتوبر</b> مساحات السيارة</span></p></li><li class="ga x9e130a" data-id="wasm" data-start="10-15"><svg preserveAspectRatio="none" viewBox="0 0 44 52" class="d" aria-hidden="true"><rect width="44" height="52"/><path class="f" d="M0 6.5H12"/><path class="f" d="M0 36.5H12"/><path class="w" d="M12 38.5H44"/></svg><p><b>الوسم</b> <span class="d">15 أكتوبر</span></p> <p class="g">أول المطر وأحلى الجو</p> <p class="j"><span><b>22 نوفمبر</b> السخان</span></p></li><li class="gw xf000c6" data-id="murabbaniya" data-start="12-06"><svg preserveAspectRatio="none" viewBox="0 0 44 40" class="d" aria-hidden="true"><rect width="44" height="40"/><path class="f" d="M0 14.5H12"/></svg><p><b>المربعانية</b> <span class="d">6 ديسمبر</span></p> <p class="g">أربعون يوما من أشد البرد، فانتبه لخرطوم الغاز والدفايات</p></li><li class="gw x4b13b0" data-id="shabt" data-start="01-15"><svg preserveAspectRatio="none" viewBox="0 0 44 26" class="d" aria-hidden="true"><rect width="44" height="26"/><path class="f" d="M0 4.5H12"/></svg><p><b>الشبط</b> <span class="d">15 يناير</span></p> <p class="g">برد رطب، فراقب الرطوبة والتسريبات بعد المطر</p></li><li class="gw x4b13b0" data-id="aqarib" data-start="02-10"><svg preserveAspectRatio="none" viewBox="0 0 44 26" class="d" aria-hidden="true"><rect width="44" height="26"/><path class="f" d="M0 8.5H12"/></svg><p><b>العقارب</b> <span class="d">10 فبراير</span></p> <p class="g">آخر البرد، وهو وقت مناسب لرش الحشرات</p></li></ol><ol><li class="gs x4b13b0" data-id="hamim" data-start="03-08"><svg preserveAspectRatio="none" viewBox="0 0 44 26" class="d" aria-hidden="true"><rect width="44" height="26"/><path class="f" d="M0 12.5H12"/><path class="w" d="M12 24.5H44"/></svg><p><b>الحميم</b> <span class="d">8 مارس</span></p> <p class="g">دفء في النهار وبرد في الليل</p> <p class="j"><span><b>1 أبريل</b> غسيل المكيفات وفحص الفريون</span></p></li><li class="gs x4b13b0" data-id="thiraan" data-start="04-03"><svg preserveAspectRatio="none" viewBox="0 0 44 26" class="d" aria-hidden="true"><rect width="44" height="26"/><path class="f" d="M0 16.5H12"/><path class="w" d="M12 5.5H44"/><path class="w" d="M12 12.5H44"/><path class="w" d="M12 16.5H44"/><path class="w" d="M12 19.5H44"/></svg><p><b>الذرعان</b> <span class="d">3 أبريل</span></p> <p class="g">آخر الربيع والحر على الباب</p> <p class="j"><span><b>8 أبريل</b> مكيف السيارة</span> <span><b>15 أبريل</b> ماء الرديتر</span> <span><b>19 أبريل</b> الإطارات وتاريخ صنعها</span> <span><b>22 أبريل</b> البطارية</span></p></li><li class="gh x4162c6" data-id="kinna" data-start="04-29"><svg preserveAspectRatio="none" viewBox="0 0 44 39" class="d" aria-hidden="true"><rect width="44" height="39"/><path class="f" d="M0 20.5H12"/><path class="w" d="M12 25.5H44"/></svg><p><b>الكنة</b> <span class="d">29 أبريل</span></p> <p class="g">يبدأ الحر وتغيب الثريا</p> <p class="j"><span><b>24 مايو</b> عوازل النوافذ والأبواب</span></p></li><li class="gh x1b84fa" data-id="thurayya" data-start="06-07"><svg preserveAspectRatio="none" viewBox="0 0 44 13" class="d" aria-hidden="true"><rect width="44" height="13"/><path class="f" d="M0 11.5H12"/></svg><p><b>الثريا</b> <span class="d">7 يونيو</span></p> <p class="g">غبار البوارح يملأ الفلاتر بسرعة</p></li><li class="gh x1b84fa" data-id="tuwaibi" data-start="06-20"><svg preserveAspectRatio="none" viewBox="0 0 44 13" class="d" aria-hidden="true"><rect width="44" height="13"/><path class="f" d="M0 12.5H12"/></svg><p><b>التويبع</b> <span class="d">20 يونيو</span></p> <p class="g">افحص ضغط الإطارات وهي باردة</p></li><li class="gh x1b84fa" data-id="jawza1" data-start="07-03"><svg preserveAspectRatio="none" viewBox="0 0 44 13" class="d" aria-hidden="true"><rect width="44" height="13"/></svg><p><b>الجوزاء الأولى</b> <span class="d">3 يوليو</span></p> <p class="g">أبعد السيارة عن الشمس</p></li><li class="gh x1b84fa" data-id="jawza2" data-start="07-16"><svg preserveAspectRatio="none" viewBox="0 0 44 13" class="d" aria-hidden="true"><rect width="44" height="13"/><path class="f" d="M0 0.5H12"/></svg><p><b>الجوزاء الثانية</b> <span class="d">16 يوليو</span></p> <p class="g">راجع قائمة السفر قبل إجازة الصيف</p></li><li class="gh x1b84fa" data-id="marzam" data-start="07-29"><svg preserveAspectRatio="none" viewBox="0 0 44 13" class="d" aria-hidden="true"><rect width="44" height="13"/><path class="f" d="M0 1.5H12"/></svg><p><b>المرزم</b> <span class="d">29 يوليو</span></p> <p class="g">افحص المكيف حين يضعف تبريده</p></li><li class="gh x1b84fa" data-id="kulaibain" data-start="08-11"><svg preserveAspectRatio="none" viewBox="0 0 44 13" class="d" aria-hidden="true"><rect width="44" height="13"/><path class="f" d="M0 2.5H12"/></svg><p><b>الكليبين</b> <span class="d">11 أغسطس</span></p> <p class="g">رطوبة عالية، فافحص تصريف المكيفات</p></li></ol></div></section>
+  <section class="s wrap"><h2>موعد يعود مع موسمه، وموعد يحسب من آخر مرة</h2><div class="scroll"><table class="tab stack xb89a77"><thead><tr><th scope="col">العمل</th><th scope="col">أنجزته</th><th scope="col">يعود إليك</th><th scope="col">لأن</th></tr></thead><tbody><tr><th scope="row">غسيل المكيفات</th><td data-h="أنجزته">10 مايو، متأخرا</td><td data-h="يعود إليك"><span class="back">1 أبريل</span></td><td data-h="لأن">موعده قبل الكنة بأربعة أسابيع مهما تأخرت فيه</td></tr><tr><th scope="row">فلاتر المكيفات</th><td data-h="أنجزته">10 يناير</td><td data-h="يعود إليك"><span class="back">9 فبراير</span></td><td data-h="لأن">تنظف كل 30 يوما</td></tr><tr><th scope="row">فلاتر المكيفات</th><td data-h="أنجزته">10 يوليو</td><td data-h="يعود إليك"><span class="back">24 يوليو</span></td><td data-h="لأن">تمتلئ في الحر والبوارح أسرع، فتنظف كل 14 يوما</td></tr><tr><th scope="row">زيت السيارة</th><td data-h="أنجزته">1 يناير</td><td data-h="يعود إليك"><span class="back">11 أبريل</span></td><td data-h="لأن">تقطع 1500 كم في الشهر، فتصل إلى 5000 كم قبل أن تمر ستة أشهر</td></tr></tbody></table></div><p class="xb89a77">ويسألك قبل تجديد كل اشتراك هل ما زلت تستخدمه، وينبهك إلى أوراقك قبل أن تنتهي بمهلة تكفي لتجديدها، فالجواز قبل ستة أشهر والإقامة قبل شهرين.</p></section>
+  <section class="s wrap two"><h2>بياناتك عندك</h2><p>لا يطلب حسابا ولا بريدا ولا رقما، لأن ما تكتبه يبقى في جهازك والمواعيد تحسب عليه، ويعمل بلا اتصال بعد أول مرة، أما نسخة أندرويد فلم تنشر بعد.</p></section>
+  <section class="s wrap two"><h2>ما الذي لا يفعله</h2><ul class="limits"><li>لا يعرف جهازك مثل كتيبه، فمدده إرشادية ويقدم عليها كتيب السيارة أو المكيف ورأي الفني.</li><li>لا يحتفظ أحد بنسخة من بياناتك، فإن غيرت جهازك أو مسحت بيانات المتصفح ضاعت، إلا إذا حفظت نسخة احتياطية بكلمة مرور.</li><li>لا ينبهك من المتصفح وهو مغلق إلا إذا ثبته على أندرويد أو Chrome وفعلت التنبيهات، وعلى آيفون يغنيك التطبيق عن ذلك.</li><li>لا يضبط الموسم بالساعة، فقد تختلف بدايته يوما أو يومين من منطقة إلى أخرى.</li></ul></section>
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <div><h2>تنويه</h2><p>نوخذة عمل مستقل لعلي العنزي ولا يمثل جهة حكومية ولا شركة، ومدد الصيانة فيه إرشادية فيقدم عليها كتيب جهازك أو سيارتك ورأي الفني، ومواعيد التجديد وشروطه مرجعها الجهة الرسمية.</p></div>
-    <ul>
-      <li><a href="../">الصفحة الرئيسية</a></li>
-      <li><a href="../privacy/">سياسة الخصوصية</a></li>
-      <li><a href="https://github.3li.info">كل الأدوات</a></li>
-    </ul>
-  </div>
-</footer>
+<footer class="foot"><div class="wrap"><div><p>نوخذة من عمل <a href="https://3li.info">علي العنزي</a>، وهو مهندس وقيادي في أمن المعلومات في الكويت ومؤلف <a href="https://gulfcyber.3li.info/">«المرجع الخليجي الشامل في الأمن السيبراني»</a>، ولا يمثل جهة حكومية ولا شركة، وشروط التجديد مرجعها الجهة الرسمية.</p></div><ul><li><a href="https://github.com/SiteQ8/Nokhatha">الشيفرة على GitHub</a></li><li><a href="https://github.3li.info/ar/">بقية أدواتي</a></li><li><a href="../privacy/">سياسة الخصوصية</a></li></ul></div></footer>
 </body>
 </html>

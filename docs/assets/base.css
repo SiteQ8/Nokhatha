@@ -25,7 +25,7 @@
   --on-ink: var(--pearl);
   --toast-accent: var(--rutab);
 
-  --tint-overdue: color-mix(in srgb, var(--sadu) 11%, var(--surface));
+  --tint-overdue: color-mix(in srgb, var(--night) 7%, var(--surface));
   --tint-soon: color-mix(in srgb, var(--rutab) 15%, var(--surface));
   --tint-ok: color-mix(in srgb, var(--sea) 9%, var(--surface));
 
@@ -54,24 +54,24 @@
     --ink-3: #8B94AE;
     --line: #2B3453;
     --sadu: #D8474D;
-    --overdue: #E8676C;
+    --overdue: #EF9450;
     --soon: #E7AF4B;
     --soon-ink: #E7AF4B;
     --ok: #41B8AC;
     --on-ink: #121728;
     --toast-accent: #8C5A08;
     --wool: #4A4458;
-    --tint-overdue: color-mix(in srgb, #E8676C 16%, var(--surface));
+    --tint-overdue: color-mix(in srgb, #EEF1F4 9%, var(--surface));
     --tint-soon: color-mix(in srgb, #E7AF4B 15%, var(--surface));
     --tint-ok: color-mix(in srgb, #41B8AC 12%, var(--surface));
     --dial-safari: color-mix(in srgb, #41B8AC 30%, var(--bg));
     --dial-shita: color-mix(in srgb, #8B94AE 30%, var(--bg));
     --dial-rabi: color-mix(in srgb, #8DB077 32%, var(--bg));
     --dial-qaith: color-mix(in srgb, #E7AF4B 32%, var(--bg));
-    --band-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%23E8676C'/%3E%3Cpath d='M15 0l5 5-5 5-5-5z' fill='%23EEF1F4'/%3E%3Cpath d='M5 3.2l1.8 1.8L5 6.8 3.2 5zM15 3.2l1.8 1.8L15 6.8 13.2 5z' fill='%23121728'/%3E%3C/svg%3E");
-    --band-car: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M0 10L6 0l6 10z' fill='%23E8676C'/%3E%3Cpath d='M0 0h6L0 10zM6 0h6v10z' fill='%23EEF1F4'/%3E%3C/svg%3E");
-    --band-subs: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Ccircle cx='3.5' cy='5' r='3.2' fill='%23E8676C'/%3E%3Ccircle cx='10.5' cy='5' r='3.2' fill='%23EEF1F4'/%3E%3C/svg%3E");
-    --band-more: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M0 0h4v10H0z' fill='%23E8676C'/%3E%3Cpath d='M8 0h4v10H8z' fill='%23EEF1F4'/%3E%3Cpath d='M4 4h4v2H4zM12 4h4v2h-4z' fill='%234A4458'/%3E%3C/svg%3E");
+    --band-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%23EF9450'/%3E%3Cpath d='M15 0l5 5-5 5-5-5z' fill='%23EEF1F4'/%3E%3Cpath d='M5 3.2l1.8 1.8L5 6.8 3.2 5zM15 3.2l1.8 1.8L15 6.8 13.2 5z' fill='%23121728'/%3E%3C/svg%3E");
+    --band-car: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M0 10L6 0l6 10z' fill='%23EF9450'/%3E%3Cpath d='M0 0h6L0 10zM6 0h6v10z' fill='%23EEF1F4'/%3E%3C/svg%3E");
+    --band-subs: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Ccircle cx='3.5' cy='5' r='3.2' fill='%23EF9450'/%3E%3Ccircle cx='10.5' cy='5' r='3.2' fill='%23EEF1F4'/%3E%3C/svg%3E");
+    --band-more: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M0 0h4v10H0z' fill='%23EF9450'/%3E%3Cpath d='M8 0h4v10H8z' fill='%23EEF1F4'/%3E%3Cpath d='M4 4h4v2H4zM12 4h4v2h-4z' fill='%234A4458'/%3E%3C/svg%3E");
     color-scheme: dark;
   }
 }
@@ -84,24 +84,24 @@
   --ink-3: #8B94AE;
   --line: #2B3453;
   --sadu: #D8474D;
-  --overdue: #E8676C;
+  --overdue: #EF9450;
   --soon: #E7AF4B;
   --soon-ink: #E7AF4B;
   --ok: #41B8AC;
   --on-ink: #121728;
   --toast-accent: #8C5A08;
   --wool: #4A4458;
-  --tint-overdue: color-mix(in srgb, #E8676C 16%, var(--surface));
+  --tint-overdue: color-mix(in srgb, #EEF1F4 9%, var(--surface));
   --tint-soon: color-mix(in srgb, #E7AF4B 15%, var(--surface));
   --tint-ok: color-mix(in srgb, #41B8AC 12%, var(--surface));
   --dial-safari: color-mix(in srgb, #41B8AC 30%, var(--bg));
   --dial-shita: color-mix(in srgb, #8B94AE 30%, var(--bg));
   --dial-rabi: color-mix(in srgb, #8DB077 32%, var(--bg));
   --dial-qaith: color-mix(in srgb, #E7AF4B 32%, var(--bg));
-  --band-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%23E8676C'/%3E%3Cpath d='M15 0l5 5-5 5-5-5z' fill='%23EEF1F4'/%3E%3Cpath d='M5 3.2l1.8 1.8L5 6.8 3.2 5zM15 3.2l1.8 1.8L15 6.8 13.2 5z' fill='%23121728'/%3E%3C/svg%3E");
-  --band-car: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M0 10L6 0l6 10z' fill='%23E8676C'/%3E%3Cpath d='M0 0h6L0 10zM6 0h6v10z' fill='%23EEF1F4'/%3E%3C/svg%3E");
-  --band-subs: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Ccircle cx='3.5' cy='5' r='3.2' fill='%23E8676C'/%3E%3Ccircle cx='10.5' cy='5' r='3.2' fill='%23EEF1F4'/%3E%3C/svg%3E");
-  --band-more: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M0 0h4v10H0z' fill='%23E8676C'/%3E%3Cpath d='M8 0h4v10H8z' fill='%23EEF1F4'/%3E%3Cpath d='M4 4h4v2H4zM12 4h4v2h-4z' fill='%234A4458'/%3E%3C/svg%3E");
+  --band-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M5 0l5 5-5 5-5-5z' fill='%23EF9450'/%3E%3Cpath d='M15 0l5 5-5 5-5-5z' fill='%23EEF1F4'/%3E%3Cpath d='M5 3.2l1.8 1.8L5 6.8 3.2 5zM15 3.2l1.8 1.8L15 6.8 13.2 5z' fill='%23121728'/%3E%3C/svg%3E");
+  --band-car: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='10'%3E%3Cpath d='M0 10L6 0l6 10z' fill='%23EF9450'/%3E%3Cpath d='M0 0h6L0 10zM6 0h6v10z' fill='%23EEF1F4'/%3E%3C/svg%3E");
+  --band-subs: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10'%3E%3Ccircle cx='3.5' cy='5' r='3.2' fill='%23EF9450'/%3E%3Ccircle cx='10.5' cy='5' r='3.2' fill='%23EEF1F4'/%3E%3C/svg%3E");
+  --band-more: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M0 0h4v10H0z' fill='%23EF9450'/%3E%3Cpath d='M8 0h4v10H8z' fill='%23EEF1F4'/%3E%3Cpath d='M4 4h4v2H4zM12 4h4v2h-4z' fill='%234A4458'/%3E%3C/svg%3E");
   color-scheme: dark;
 }
 
