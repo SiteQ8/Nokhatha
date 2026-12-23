@@ -11,7 +11,7 @@ const json = (p) => JSON.parse(read(p));
 const problems = [];
 const bad = (msg) => problems.push(msg);
 
-const BINARY = new Set(['.png', '.webp', '.jpg', '.jpeg', '.gif', '.ico', '.woff', '.woff2', '.ttf', '.otf', '.pdf', '.zip']);
+const BINARY = new Set(['.png', '.webp', '.jpg', '.jpeg', '.gif', '.ico', '.woff', '.woff2', '.ttf', '.otf', '.pdf', '.zip', '.mp4']);
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
     if (['.git', 'node_modules', '.build', 'DerivedData', '.swiftpm', '.gradle', 'build', '.kotlin'].includes(name)) continue;
